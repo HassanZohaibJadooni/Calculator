@@ -7,7 +7,7 @@
 ![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-A **modern, interactive calculator** built with **HTML, CSS, JavaScript, and jQuery**.  
+A **modern, interactive calculator*built with **HTML, CSS, JavaScript, and jQuery**.  
 Supports **basic arithmetic operations, percentages, decimals, repeated calculations, backspace, and keyboard input**.  
 The UI is **dark-themed, minimal, and user-friendly**, with a secondary expression display for better tracking.
 
@@ -17,7 +17,7 @@ The UI is **dark-themed, minimal, and user-friendly**, with a secondary expressi
 
 Check out the live demo here:
 
-[Calculator Live Demo](https://calculator-one-rouge-79.vercel.app/)
+[Calculator Live Demo]()
 
 ---
 
@@ -137,42 +137,42 @@ No server setup needed; fully client-side project.
 
  💡 How to Use
 
-### 1️⃣ Click buttons or use keyboard for input
-### 2️⃣ Basic operators: + - \* /
-### 3️⃣ Decimal point: .
-### 4️⃣ Percent calculation: %
-### 5️⃣ Clear all: C
-### 6️⃣ Backspace: « or keyboard Backspace
-### 7️⃣ Equals: = or keyboard Enter
-### 8️⃣ Repeat last operation by pressing = again
+1️⃣ Click buttons or use keyboard for input
+2️⃣ Basic operators: + - \/
+3️⃣ Decimal point: .
+4️⃣ Percent calculation: %
+5️⃣ Clear all: C
+6️⃣ Backspace: « or keyboard Backspace
+7️⃣ Equals: = or keyboard Enter
+8️⃣ Repeat last operation by pressing = again
 
 # 🧠 Learning Points, Future Improvements & Author
 
-* Learning Points:
+Learning Points:
 
-* DOM manipulation using jQuery
+DOM manipulation using jQuery
 
-* Handling keyboard events
+Handling keyboard events
 
-* Floating point and decimal precision handling
+Floating point and decimal precision handling
 
-* Expression evaluation and error handling (divide by zero)
+Expression evaluation and error handling (divide by zero)
 
-* Clean UI & UX design principles for calculator apps
+Clean UI & UX design principles for calculator apps
 
-* Future Improvements:
+Future Improvements:
 
-* Dark/Light mode toggle
+Dark/Light mode toggle
 
-* Responsive design for tablets and mobile
+Responsive design for tablets and mobile
 
-* History panel for previous calculations
+History panel for previous calculations
 
-* Memory buttons (M+, M-, MR)
+Memory buttons (M+, M-, MR)
 
-* Advanced scientific calculator functions
+Advanced scientific calculator functions
 
-# 👨‍💻 Author
+👨‍💻 Author
 Hassan Zohaib Jadoon
 GitHub: HassanZohaibJadooni
 

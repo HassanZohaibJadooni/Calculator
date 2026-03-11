@@ -119,7 +119,7 @@ calculator project
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/HassanZohaibJadooni/calculator-app.git
+git clone https://github.com/HassanZohaibJadooni/Calculator.git
 ```
 
 ---

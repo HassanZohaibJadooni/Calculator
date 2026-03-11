@@ -174,9 +174,7 @@ Advanced scientific calculator functions
 
 👨‍💻 Author
 Hassan Zohaib Jadoon
-GitHub: HassanZohaibJadooni
-
-Live Demo: Calculator
+GitHub: https://github.com/HassanZohaibJadooni/
 
 ⭐ If you like this project, please **star the repository**.
 ```

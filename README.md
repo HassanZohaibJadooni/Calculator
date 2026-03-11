@@ -126,7 +126,7 @@ git clone https://github.com/HassanZohaibJadooni/Calculator.git
 
 ### 2️⃣ Move to project folder:
 
-cd calculator-app
+cd Calculator
 
 ### 3️⃣ Open index.html in your browser.
 

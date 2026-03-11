@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Task 2</title>
+    <link rel="icon" href="icons.jpg" type="image/x-icon">
+    <style>
+      /* Body - Thora gradient add kiya hai background mein */
+      body {
+        background: radial-gradient(circle, #2c2c2c 0%, #121212 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      /* Calculator Box - Borders ko soft kiya hai */
+      .calculator {
+        background: #1e1e1e;
+        border-radius: 24px;
+        padding: 25px;
+        width: 340px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+        border: 1px solid #333;
+      }
+
+      /* Expression Display - Operands ke liye chota display */
+      #roundDisplay {
+        color: #888;
+        font-size: 0.9rem;
+        text-align: right;
+        margin-bottom: 8px;
+        padding-right: 10px;
+        min-height: 20px;
+        font-weight: 400;
+      }
+
+      /* Main Display - Isko improve kiya gaya hai */
+      .display {
+        width: 100%;
+        border: none;
+        border-radius: 16px;
+        padding: 20px;
+        font-size: 2.5rem; /* Size bara kar diya */
+        text-align: right;
+        margin-bottom: 25px; /* Buttons se thora door */
+        background: #252525;
+        color: #fff;
+        box-sizing: border-box;
+        box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.3); /* Inner shadow for depth */
+        outline: none;
+        letter-spacing: 1px;
+      }
+
+      /* Buttons Grid */
+      .buttons {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px; /* Gap barhaya hai */
+      }
+
+      /* Base Button - Roundness aur Font fix kiya */
+      button {
+        border: none;
+        border-radius: 18px; /* Slightly squircle look */
+        padding: 20px 0;
+        font-size: 1.4rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 0px #000; /* Flat style shadow */
+      }
+
+      button:active {
+        transform: translateY(2px);
+        box-shadow: 0 2px 0px #000;
+      }
+
+      /* Number Buttons */
+      .btn,
+      .decimal {
+        background: #333333;
+        color: #fff;
+      }
+
+      .btn:hover {
+        background: #404040;
+      }
+
+      /* Operator Buttons - Vivid Orange */
+      .operator,
+      #percent {
+        background: #ff9f0a;
+        color: #fff;
+      }
+
+      .operator:hover {
+        background: #ffb340;
+      }
+
+      /* Clear Button - Red */
+      .clear {
+        background: #ff453a;
+        color: #fff;
+      }
+
+      /* Remove/Backspace Button - Blue/Indigo */
+      #remove {
+        background: #5e5ce6;
+        color: #fff;
+      }
+
+      /* Equals Button - Full blue style */
+      #equals {
+        grid-column: span 2;
+        background: #0a84ff;
+        color: #fff;
+        border-radius: 18px;
+      }
+
+      #equals:hover {
+        background: #409fff;
+      }
+    </style>
+    <script src="jquerylibrary.min.js"></script>
+  </head>
+
+  <body>
+    <div class="calculator">
+      <span id="roundDisplay"></span>
+      <input type="text" class="display" id="display" value="0" readonly />
+      <div class="buttons">
+        <button class="btn" value="7">7</button>
+        <button class="btn" value="8">8</button>
+        <button class="btn" value="9">9</button>
+        <button id="remove">«</button>
+
+        <button class="btn" value="4">4</button>
+        <button class="btn" value="5">5</button>
+        <button class="btn" value="6">6</button>
+        <button class="operator" value="+">+</button>
+
+        <button class="btn" value="1">1</button>
+        <button class="btn" value="2">2</button>
+        <button class="btn" value="3">3</button>
+        <button class="operator" value="-">-</button>
+
+        <button class="clear" id="clear">C</button>
+        <button class="btn" value="0">0</button>
+        <button class="decimal" value=".">.</button>
+        <button style="font-size: 1.2 rem" class="operator" value="*">X</button>
+
+        <button id="equals">=</button>
+        <button id="percent">%</button>
+        <button class="operator" value="/">÷</button>
+      </div>
+    </div>
+  </body>
+  <script src="calculator.js"></script>
+</html>

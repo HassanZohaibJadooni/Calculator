@@ -17,7 +17,7 @@ The UI is **dark-themed, minimal, and user-friendly**, with a secondary expressi
 
 Check out the live demo here:
 
-[Calculator Live Demo]()
+[Calculator Live Demo](https://calculator-one-rouge-79.vercel.app/)
 
 ---
 
